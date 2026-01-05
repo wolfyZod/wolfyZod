@@ -2,23 +2,26 @@
 
 ## 🔧 About Me
 - Electrical and Electronics Engineering undergraduate  
-- Focused on **VLSI, RTL Design, and Embedded IoT Systems**  
-- Interested in hardware–software co-design and system-level engineering  
+- Focused on **VLSI, RTL Design, Embedded Systems & IoT**  
+- Building systems from hardware fundamentals to real-world projects
 
 ---
 
 ## 🧠 Skills
-- **VLSI / RTL:** Digital Electronics, CMOS Basics, Verilog (RTL)
+- **VLSI / RTL:** Digital Logic, CMOS Basics, Verilog (RTL)
 - **Embedded:** STM32, ESP32, ARM MCUs, Embedded C
-- **IoT:** Sensors, UART, SPI, I2C, MQTT, HTTP
+- **IoT:** Sensor interfacing, UART/SPI/I2C, MQTT, HTTP
 - **Tools:** Keil, STM32CubeIDE, VS Code, Git
 - **Programming:** C, Embedded C, Python (basic)
 
 ---
 
-## 📫 Contact
+## 🔗 Connect with Me
 - 📧 Email: **preetampradosh@gmail.com**
+- 🔗 LinkedIn: **linkedin.com/in/pradosh-preetam-300814258**
+- 🐦 Twitter (X): **@_pradosh_**
+- 📸 Instagram: **@_whx.preetam_**
 
 ---
 
-⭐ *Learning by building. Focused on core electronics.*
+⭐ *Learning by building. Always improving core electronics skills.*
