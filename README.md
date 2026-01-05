@@ -15,7 +15,7 @@
 ---
 
 ## 🔗 Connect
-- 📧 Email: **your_email@example.com**
+- 📧 Email: **preetampradosh@gmail.com**
 - 🔗 LinkedIn: **pradosh-preetam**
 - 🐦 Twitter (X): **@_pradosh_**
 - 📸 Instagram: **@_whx.preetam_**
