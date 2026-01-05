@@ -1,60 +1,24 @@
 # 👋 Hi, I'm Pradosh
 
-## 🚀 About Me
-- Electrical and Electronics Engineering undergraduate
-- Focused on **VLSI Design, RTL Development, and Embedded IoT Systems**
-- Interested in building systems from **transistor → RTL → firmware → hardware**
-- Strong belief in **learning by implementation and verification**
+## 🔧 About Me
+- Electrical and Electronics Engineering undergraduate  
+- Focused on **VLSI, RTL Design, and Embedded IoT Systems**  
+- Interested in hardware–software co-design and system-level engineering  
 
 ---
 
-## 🔧 Technical Interests
-- **VLSI & RTL Design**
-  - CMOS fundamentals
-  - Digital logic design
-  - RTL coding (Verilog/SystemVerilog – learning & practice)
-  - Timing, synthesis, and basic verification concepts
-
-- **Embedded Systems**
-  - Microcontrollers (ARM-based, ESP32, STM32)
-  - Bare-metal programming and peripheral interfacing
-  - Debugging at register and hardware level
-
-- **IoT & Edge Systems**
-  - Sensor interfacing and data acquisition
-  - Communication protocols (UART, SPI, I2C, MQTT, HTTP)
-  - Edge-device level system design
+## 🧠 Skills
+- **VLSI / RTL:** Digital Electronics, CMOS Basics, Verilog (RTL)
+- **Embedded:** STM32, ESP32, ARM MCUs, Embedded C
+- **IoT:** Sensors, UART, SPI, I2C, MQTT, HTTP
+- **Tools:** Keil, STM32CubeIDE, VS Code, Git
+- **Programming:** C, Embedded C, Python (basic)
 
 ---
 
-## 🧠 Skills & Tools
-- **Hardware:** Digital Electronics, Microcontrollers, Sensors, Power Basics  
-- **HDL:** Verilog (RTL-level design)  
-- **Programming:** C, Embedded C, Python (basic)  
-- **Tools:** Keil, STM32CubeIDE, VS Code, Git  
-- **Concepts:** FSMs, timing analysis basics, hardware–software co-design
+## 📫 Contact
+- 📧 Email: **preetampradosh@gmail.com**
 
 ---
 
-## 📂 What You'll Find Here
-- RTL design practice modules and testbenches
-- Embedded system projects with clear documentation
-- IoT prototypes integrating hardware + firmware
-- Learning notes on VLSI and embedded fundamentals
-
----
-
-## 🎯 Current Focus
-- Strengthening **RTL design and verification fundamentals**
-- Building **end-to-end embedded + IoT projects**
-- Preparing for **core electronics / semiconductor roles**
-
----
-
-## 📫 Connect
-- Open to collaboration, learning, and technical discussions
-- Interested in **VLSI, Embedded, IoT, and semiconductor research/projects**
-
----
-
-⭐ *Always building, testing, and improving.*
+⭐ *Learning by building. Focused on core electronics.*
